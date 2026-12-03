@@ -531,6 +531,21 @@ nav {
     border-radius: 5px;
 }
 
+.feature-row .card-link {
+    margin-top: 1.4rem;
+}
+
+.feature-shot {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-lg);
+    box-shadow:
+        0 24px 50px -18px rgba(0, 21, 69, 0.4),
+        0 2px 6px rgba(0, 21, 69, 0.08),
+        0 0 0 1px rgba(0, 21, 69, 0.08);
+}
+
 .feature-row-media {
     display: flex;
     flex-direction: column;

@@ -41,7 +41,7 @@
       "runtimePlatform": "Java 21+, Spring Boot 4+",
       "license": "https://www.apache.org/licenses/LICENSE-2.0",
       "isAccessibleForFree": true,
-      "keywords": "spring-boot, dev-services, observability, opentelemetry, generative-ai, cloud-native, java, modular, open-source",
+      "keywords": "spring-boot, dev-services, dev-ui, observability, opentelemetry, generative-ai, cloud-native, java, modular, open-source",
       "author": {
         "@type": "Person",
         "name": "Thomas Vitale",
@@ -115,7 +115,11 @@
                         </svg>
                     </div>
                     <h3>Zero-Code Dev Services</h3>
-                    <p>Add one dependency. Run your app. Arconia auto-provisions and wires a containerized PostgreSQL, Grafana, Kafka, Redis, Ollama — and 20+ other services — with zero code and zero configuration.</p>
+                    <p>Add one dependency. Run your app. Arconia auto-provisions and wires containerized services like PostgreSQL, Keycloak, Kafka, Grafana, and Ollama. Over 20 services supported, with zero code and zero configuration.</p>
+                    <a href="https://docs.arconia.io/arconia/latest/dev-services/" class="card-link">
+                        Explore Dev Services
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    </a>
                 </div>
                 <div class="feature-row-media">
                     <div class="snippet snippet-code" data-label="build.gradle">
@@ -129,6 +133,30 @@
             <article class="feature-row">
                 <div class="feature-row-text">
                     <div class="card-icon">
+                        <!-- Dev UI / app window icon -->
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="4" width="20" height="16" rx="2"/>
+                            <path d="M2 9h20"/>
+                            <path d="M9 9v11"/>
+                        </svg>
+                    </div>
+                    <h3>A Dev UI for Your Running App</h3>
+                    <p>Add one dependency. Open your browser. Inspect configuration, change log levels, follow live logs, and manage your Dev Services while you develop. Zero code, and never packaged into production.</p>
+                    <a href="https://docs.arconia.io/arconia/latest/dev-ui/" class="card-link">
+                        Explore the Dev UI
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    </a>
+                </div>
+                <div class="feature-row-media">
+                    <div class="snippet snippet-code" data-label="build.gradle">
+                        <pre><code class="language-gradle">developmentOnly 'io.arconia:arconia-dev'</code></pre>
+                    </div>
+                    <img class="feature-shot" src="arconia-dev-ui.webp" width="1600" height="819" loading="lazy" alt="The Overview page of the Arconia Dev UI, showing the application, Spring, Java, and system details of a running app, with navigation to Modules, Dev Services, Configuration, and Dependencies.">
+                </div>
+            </article>
+            <article class="feature-row">
+                <div class="feature-row-text">
+                    <div class="card-icon">
                         <!-- Observability icon -->
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                             <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
@@ -136,6 +164,10 @@
                     </div>
                     <h3>Unified Observability with OpenTelemetry</h3>
                     <p>One dependency. Logs, metrics, and traces. Instrumented and exported via OTLP. Built on Spring's Micrometer observability foundation.</p>
+                    <a href="https://docs.arconia.io/arconia/latest/opentelemetry/" class="card-link">
+                        Explore OpenTelemetry
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    </a>
                 </div>
                 <div class="feature-row-media">
                     <div class="snippet snippet-code" data-label="build.gradle">
@@ -159,6 +191,10 @@
                     </div>
                     <h3>Multitenancy Without the Boilerplate</h3>
                     <p>Resolve the tenant from each request, propagate it through the call stack with scoped values, and isolate data per tenant. Declare your tenants in configuration. Logs, metrics, and traces are enriched automatically.</p>
+                    <a href="https://docs.arconia.io/arconia/latest/multitenancy/" class="card-link">
+                        Explore Multitenancy
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    </a>
                 </div>
                 <div class="feature-row-media">
                     <div class="snippet snippet-code" data-label="application.yml">
@@ -181,11 +217,15 @@
                         </svg>
                     </div>
                     <h3>First-Class GenAI Observability</h3>
-                    <p>OpenTelemetry GenAI semantic conventions for Spring AI apps. Switch flavours — OpenLit, OpenLLMetry, or LangSmith — with one line of config.</p>
+                    <p>OpenTelemetry GenAI semantic conventions for Spring AI apps. Switch between the OpenLit, OpenLLMetry, LangSmith, and Langfuse flavors with one line of config.</p>
+                    <a href="https://docs.arconia.io/arconia/latest/observability/semantic-conventions/generative-ai/" class="card-link">
+                        Explore GenAI Observability
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    </a>
                 </div>
                 <div class="feature-row-media">
                     <div class="snippet snippet-code" data-label="application.yml">
-                        <pre><code class="language-yaml"><span class="comment"># Flavor: opentelemetry | openlit | openllmetry | langsmith</span>
+                        <pre><code class="language-yaml"><span class="comment"># Flavor: opentelemetry | openlit | openllmetry | langsmith | langfuse</span>
 arconia.observations.conventions.opentelemetry.ai.flavor: openlit</code></pre>
                     </div>
                 </div>
@@ -201,6 +241,10 @@ arconia.observations.conventions.opentelemetry.ai.flavor: openlit</code></pre>
                     </div>
                     <h3>One CLI for the Whole Lifecycle</h3>
                     <p>Create, run, test, and build Spring Boot apps with a single tool, Gradle or Maven, any OS. Install via <code>brew install arconia-io/tap/arconia-cli</code>.</p>
+                    <a href="https://docs.arconia.io/arconia-cli/latest/" class="card-link">
+                        Explore the CLI
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    </a>
                 </div>
                 <div class="feature-row-media">
                     <div class="snippet snippet-shell" data-label="Terminal">
@@ -224,11 +268,15 @@ arconia.observations.conventions.opentelemetry.ai.flavor: openlit</code></pre>
                     </div>
                     <h3>One-Command Version Upgrades</h3>
                     <p>Curated OpenRewrite recipes for Spring Boot, Spring AI, Spring Cloud, JUnit, Testcontainers, and Arconia itself. Bundled with the CLI, no setup required.</p>
+                    <a href="https://docs.arconia.io/arconia-migrations/latest/" class="card-link">
+                        Explore Migrations
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    </a>
                 </div>
                 <div class="feature-row-media">
                     <div class="snippet snippet-shell" data-label="Terminal">
-                        <pre><code class="language-sh"><span class="prompt">$</span> arconia update spring-boot --to-version 4.1
-<span class="prompt">$</span> arconia update spring-ai --to-version 2.0</code></pre>
+                        <pre><code class="language-sh"><span class="prompt">$</span> arconia update spring-boot --to-version 4.2
+<span class="prompt">$</span> arconia update spring-ai --to-version 2.1</code></pre>
                     </div>
                 </div>
             </article>
@@ -250,7 +298,7 @@ arconia.observations.conventions.opentelemetry.ai.flavor: openlit</code></pre>
                     </svg>
                 </div>
                 <h3>Arconia Framework</h3>
-                <p>The modular Spring Boot add-on at the core of Arconia. Modules for Dev Services, OpenTelemetry, Generative AI, Multitenancy, and Kubernetes.</p>
+                <p>The modular Spring Boot add-on at the core of Arconia. Modules for Dev Services, Dev UI, OpenTelemetry, Generative AI, Multitenancy, and Kubernetes.</p>
                 <a href="https://docs.arconia.io/arconia/latest/index.html" class="card-link">
                     Learn more
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
